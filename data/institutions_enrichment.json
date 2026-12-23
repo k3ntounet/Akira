@@ -1,0 +1,466 @@
+{
+  "_description": "Enrichissement du référentiel (le fichier XLSX original n'est jamais modifié). Clé = sigle, ou nom exact si pas de sigle. aliases : noms alternatifs (FR/EN) ; extraDomains : domaines supplémentaires ; strategic : institution stratégique (alertes renforcées) ; distinctive : nom propre au Cameroun (pas de pénalité si le pays est inconnu) ; sector : secteur. Modifiable par un administrateur puis ré-import. groupDomains : domaines d'un groupe international, retirés des domaines propres et traités comme indice faible.",
+  "_version": "2026-12-18",
+  "categoryDefaults": {
+    "Institutions de premier plan": {
+      "sector": "Administration publique",
+      "strategic": true,
+      "priority": "critical"
+    },
+    "Ministères sectoriels": {
+      "sector": "Administration publique",
+      "strategic": false,
+      "priority": "high"
+    },
+    "Organismes rattachés": {
+      "sector": "Administration publique",
+      "strategic": false,
+      "priority": "high"
+    },
+    "Banques": {
+      "sector": "Finance & Banque",
+      "strategic": true,
+      "priority": "critical"
+    },
+    "Entreprises de logiciels": {
+      "sector": "Technologies & IT",
+      "strategic": false,
+      "priority": "high"
+    }
+  },
+  "institutions": {
+    "Présidence de la République": {
+      "aliases": [
+        "Presidency of the Republic",
+        "Presidency of the Republic of Cameroon",
+        "Présidence de la République du Cameroun"
+      ]
+    },
+    "SPM": {
+      "aliases": [
+        "Prime Minister's Office",
+        "Services of the Prime Minister",
+        "Primature"
+      ]
+    },
+    "Assemblée Nationale": {
+      "aliases": [
+        "National Assembly",
+        "Assemblée Nationale du Cameroun"
+      ]
+    },
+    "Cour Suprême": {
+      "aliases": [
+        "Supreme Court",
+        "Cour Suprême du Cameroun"
+      ]
+    },
+    "Sénat": {
+      "aliases": [
+        "Senate",
+        "Sénat du Cameroun"
+      ],
+      "extraDomains": [
+        "senat.cm"
+      ]
+    },
+    "CC": {
+      "aliases": [
+        "Constitutional Council"
+      ]
+    },
+    "MINSANTE": {
+      "aliases": [
+        "Ministry of Public Health"
+      ],
+      "sector": "Santé",
+      "strategic": true
+    },
+    "MINREX": {
+      "aliases": [
+        "Ministry of External Relations"
+      ],
+      "strategic": true
+    },
+    "MINSEP": {
+      "aliases": [
+        "Ministry of Sports and Physical Education"
+      ]
+    },
+    "MINTOUR": {
+      "aliases": [
+        "Ministry of Tourism and Leisure",
+        "MINTOUL"
+      ],
+      "sector": "Hôtellerie & Tourisme"
+    },
+    "MINT": {
+      "aliases": [
+        "Ministry of Transport"
+      ],
+      "sector": "Transport & Logistique"
+    },
+    "MINTSS": {
+      "aliases": [
+        "Ministry of Labour and Social Security"
+      ]
+    },
+    "MINEFOP": {
+      "aliases": [
+        "Ministry of Employment and Vocational Training"
+      ]
+    },
+    "MINESEC": {
+      "aliases": [
+        "Ministry of Secondary Education"
+      ],
+      "sector": "Éducation"
+    },
+    "MINESUP": {
+      "aliases": [
+        "Ministry of Higher Education"
+      ],
+      "sector": "Éducation"
+    },
+    "MINEP": {
+      "aliases": [
+        "Ministry of Environment",
+        "MINEPDED"
+      ]
+    },
+    "MINFOPRA": {
+      "aliases": [
+        "Ministry of Public Service and Administrative Reform"
+      ]
+    },
+    "MINFOF": {
+      "aliases": [
+        "Ministry of Forestry and Wildlife"
+      ]
+    },
+    "MINDUH": {
+      "aliases": [
+        "MINHDU",
+        "Ministry of Housing and Urban Development"
+      ]
+    },
+    "MINPOSTEL": {
+      "aliases": [
+        "Ministry of Posts and Telecommunications"
+      ],
+      "sector": "Télécommunications",
+      "strategic": true
+    },
+    "MINRESI": {
+      "aliases": [
+        "Ministry of Scientific Research and Innovation"
+      ]
+    },
+    "MINEPAT": {
+      "aliases": [
+        "Ministry of Economy, Planning and Regional Development"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "MINEPIA": {
+      "aliases": [
+        "Ministry of Livestock, Fisheries and Animal Industries"
+      ],
+      "sector": "Agriculture & Agroalimentaire"
+    },
+    "MINEE": {
+      "aliases": [
+        "Ministry of Water Resources and Energy"
+      ],
+      "sector": "Énergie & Utilities",
+      "strategic": true
+    },
+    "MINADER": {
+      "aliases": [
+        "Ministry of Agriculture and Rural Development"
+      ],
+      "sector": "Agriculture & Agroalimentaire"
+    },
+    "MINAS": {
+      "aliases": [
+        "Ministry of Social Affairs"
+      ]
+    },
+    "MINCOM": {
+      "aliases": [
+        "Ministry of Communication"
+      ],
+      "sector": "Médias & Communication"
+    },
+    "MINCOMMERCE": {
+      "aliases": [
+        "Ministry of Trade"
+      ],
+      "sector": "Commerce & Distribution"
+    },
+    "MINATD": {
+      "aliases": [
+        "MINAT",
+        "Ministry of Territorial Administration"
+      ],
+      "strategic": true
+    },
+    "MINDCAF": {
+      "aliases": [
+        "MINDAF",
+        "Ministry of State Property, Surveys and Land Tenure"
+      ]
+    },
+    "MINPMEESA": {
+      "aliases": [
+        "Ministry of Small and Medium-sized Enterprises"
+      ]
+    },
+    "MINTP": {
+      "aliases": [
+        "Ministry of Public Works"
+      ],
+      "sector": "Construction & Immobilier"
+    },
+    "MINJEC": {
+      "aliases": [
+        "MINJEUN",
+        "Ministry of Youth Affairs and Civic Education"
+      ]
+    },
+    "MINPROFF": {
+      "aliases": [
+        "Ministry of Women's Empowerment and the Family"
+      ]
+    },
+    "MINEDUB": {
+      "aliases": [
+        "Ministry of Basic Education"
+      ],
+      "sector": "Éducation"
+    },
+    "MINAC": {
+      "aliases": [
+        "MINCULT",
+        "Ministry of Arts and Culture"
+      ]
+    },
+    "MINFI": {
+      "aliases": [
+        "Ministry of Finance"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "MINJUSTICE": {
+      "aliases": [
+        "Ministry of Justice"
+      ],
+      "strategic": true
+    },
+    "DGI": {
+      "aliases": [
+        "Direction Générale des Impôts du Cameroun",
+        "Directorate General of Taxation"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "DGD": {
+      "aliases": [
+        "Douanes Camerounaises",
+        "Cameroon Customs"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true,
+      "distinctive": true
+    },
+    "DGTCFM": {
+      "aliases": [
+        "Direction Générale du Trésor, de la Coopération Financière et Monétaire",
+        "Trésor Public du Cameroun"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "SNH": {
+      "aliases": [
+        "National Hydrocarbons Corporation",
+        "Société Nationale des Hydrocarbures du Cameroun"
+      ],
+      "sector": "Énergie & Utilities",
+      "strategic": true
+    },
+    "ARMP": {
+      "aliases": [
+        "Public Contracts Regulatory Agency"
+      ]
+    },
+    "ART": {
+      "aliases": [
+        "Telecommunications Regulatory Board",
+        "Agence de Régulation des Télécommunications"
+      ],
+      "sector": "Télécommunications",
+      "strategic": true
+    },
+    "ARSEL": {
+      "aliases": [
+        "Electricity Sector Regulatory Agency",
+        "Agence de Régulation du Secteur de l'Électricité"
+      ],
+      "sector": "Énergie & Utilities",
+      "strategic": true,
+      "distinctive": true
+    },
+    "CIPA": {
+      "aliases": [
+        "Investment Promotion Agency",
+        "Cameroon Investment Promotion Agency",
+        "Invest in Cameroon"
+      ]
+    },
+    "APME": {
+      "aliases": [
+        "Agence de Promotion des Petites et Moyennes Entreprises",
+        "SME Promotion Agency"
+      ]
+    },
+    "INS": {
+      "aliases": [
+        "National Institute of Statistics",
+        "Institut National de la Statistique du Cameroun"
+      ]
+    },
+    "NAIF": {
+      "aliases": [
+        "ANIF",
+        "National Agency for Financial Investigation"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "APN": {
+      "aliases": [
+        "National Ports Authority"
+      ],
+      "sector": "Transport & Logistique",
+      "strategic": true
+    },
+    "ONZFI": {
+      "aliases": [
+        "National Office of Industrial Free Zones"
+      ]
+    },
+    "CCAA": {
+      "aliases": [
+        "Cameroon Civil Aviation Authority",
+        "Autorité Aéronautique"
+      ],
+      "sector": "Transport & Logistique",
+      "strategic": true,
+      "distinctive": true
+    },
+    "CAMWATER": {
+      "aliases": [
+        "Cameroon Water Utilities Corporation"
+      ],
+      "sector": "Énergie & Utilities",
+      "strategic": true,
+      "distinctive": true
+    },
+    "CENAME": {
+      "aliases": [
+        "Centrale Nationale d'Approvisionnement en Médicaments Essentiels"
+      ],
+      "sector": "Santé",
+      "distinctive": true
+    },
+    "LANACOME": {
+      "aliases": [
+        "Laboratoire National de Contrôle de Qualité des Médicaments"
+      ],
+      "sector": "Santé",
+      "distinctive": true
+    },
+    "EDC": {
+      "aliases": [
+        "Electricity Development Corporation"
+      ],
+      "sector": "Énergie & Utilities",
+      "strategic": true
+    },
+    "CSPH": {
+      "aliases": [
+        "Caisse de Stabilisation des Prix des Hydrocarbures"
+      ],
+      "sector": "Énergie & Utilities",
+      "extraDomains": [
+        "csph.cm"
+      ]
+    },
+    "ELECAM": {
+      "aliases": [
+        "Elections Cameroon",
+        "Élections Cameroon"
+      ],
+      "strategic": true,
+      "distinctive": true
+    },
+    "CNPS": {
+      "aliases": [
+        "National Social Insurance Fund"
+      ],
+      "sector": "Finance & Banque",
+      "strategic": true
+    },
+    "Afriland First Bank": {
+      "distinctive": true
+    },
+    "BICEC": {
+      "distinctive": true
+    },
+    "Africa Golden Bank": {
+      "distinctive": true
+    },
+    "TW Micronics": {
+      "distinctive": true
+    },
+    "Crestlancing": {
+      "distinctive": true
+    },
+    "Fotetsa": {
+      "distinctive": true
+    },
+    "Ecobank Cameroun": {
+      "groupDomains": [
+        "ecobank.com"
+      ]
+    },
+    "BGFIBank Cameroun": {
+      "groupDomains": [
+        "groupebgfibank.com"
+      ]
+    },
+    "Citibank Cameroun": {
+      "groupDomains": [
+        "citigroup.com"
+      ]
+    },
+    "Standard Chartered Bank Cameroun": {
+      "aliases": [
+        "Standard Chartered Cameroun",
+        "Standard Chartered Cameroon"
+      ],
+      "groupDomains": [
+        "sc.com"
+      ]
+    },
+    "Access Bank Cameroun": {
+      "groupDomains": [
+        "accessbankplc.com"
+      ]
+    }
+  }
+}

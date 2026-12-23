@@ -1,0 +1,27 @@
+# /etc/systemd/system/akira.service — adapter User, WorkingDirectory et le chemin de node
+[Unit]
+Description=AKIRA CYBERWAR
+After=network-online.target mongod.service
+Wants=network-online.target
+
+[Service]
+User=akira
+WorkingDirectory=/opt/akira
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node server/index.js
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+# Seuls dossiers accessibles en écriture (ajouter BACKUP_DIR s'il est ailleurs)
+ReadWritePaths=/opt/akira/logs /opt/akira/backups
+
+[Install]
+WantedBy=multi-user.target

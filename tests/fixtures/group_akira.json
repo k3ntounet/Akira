@@ -1,0 +1,137 @@
+[
+ {
+  "captcha": false,
+  "meta": "Akira is a ransomware group first observed in March 2023, targeting both Windows and Linux environments, with a particular focus on corporate networks and VMware ESXi servers. The group employs a double extortion model, stealing sensitive data before encrypting systems and threatening to leak it on a Tor-based leak site if ransom demands are not met. Akira typically gains initial access through exploitation of unpatched VPN services, compromised RDP credentials, phishing, or abuse of legitimate remote administration tools. Its Windows variant uses the Windows CryptoAPI to encrypt files, appending the “.akira” extension while skipping critical system folders to maintain system stability. Ransom demands have ranged from $200,000 to over $4 million, typically requested in Bitcoin, and the group has been linked to high-profile incidents affecting education, manufacturing, and healthcare sectors. Akira appears to operate independently rather than as a Ransomware-as-a-Service, and continues to evolve, with recent variants improving encryption speed and evasion techniques.",
+  "locations": [
+   {
+    "slug": "https://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion/",
+    "fqdn": "akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion",
+    "title": "",
+    "version": 3,
+    "available": true,
+    "updated": "2026-12-18 08:04:36.433",
+    "lastscrape": "2026-12-18 08:04:36.433",
+    "fs": false,
+    "chat": false,
+    "admin": false,
+    "screen": "iVBORw0KGgoFAKE-FOR-TEST",
+    "source": "PCFET0NUWVBFIGh0bWw+FAKE"
+   },
+   {
+    "slug": "https://akiralkzxzq2dsrzsrvbr2xgbbu2wgsmxryd4csgfameg52n7efvr2id.onion/",
+    "fqdn": "akiralkzxzq2dsrzsrvbr2xgbbu2wgsmxryd4csgfameg52n7efvr2id.onion",
+    "title": "DISRUPTION // OPERATION DYSTOPIA",
+    "version": 3,
+    "available": true,
+    "updated": "2026-12-18 08:03:26.273",
+    "lastscrape": "2026-12-18 08:03:26.273",
+    "fs": false,
+    "chat": true,
+    "admin": false,
+    "screen": "iVBORw0KGgoFAKE-FOR-TEST",
+    "source": "PCFET0NUWVBFIGh0bWw+FAKE"
+   },
+   {
+    "slug": "https://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion/l",
+    "fqdn": "akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion",
+    "title": "",
+    "version": 3,
+    "available": true,
+    "updated": "2026-12-18 07:00:42.494",
+    "lastscrape": "2026-12-18 07:00:42.494",
+    "fs": false,
+    "chat": false,
+    "admin": false,
+    "screen": "iVBORw0KGgoFAKE-FOR-TEST",
+    "source": "PCFET0NUWVBFIGh0bWw+FAKE"
+   },
+   {
+    "slug": "http://3i7uisihrgv3v7kjafmhahhcmtjfepckhw5vournekuamhbt37liplid.onion/",
+    "fqdn": "3i7uisihrgv3v7kjafmhahhcmtjfepckhw5vournekuamhbt37liplid.onion",
+    "title": null,
+    "version": 3,
+    "available": false,
+    "updated": "2026-09-18 16:46:04.488645",
+    "lastscrape": "Never",
+    "fs": true,
+    "chat": false,
+    "admin": false,
+    "screen": "iVBORw0KGgoFAKE-FOR-TEST",
+    "source": "PCFET0NUWVBFIGh0bWw+FAKE"
+   }
+  ],
+  "profile": [
+   "https://www.sentinelone.com/labs/akira-ransomware-attacks-vpn-appliances",
+   "https://www.bleepingcomputer.com/news/security/akira-ransomware-now-targets-linux-vmware-esxi-servers",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/2024/04/04/akira-ransomware"
+  ],
+  "ransomware_galaxy_value": "",
+  "private": false,
+  "jabber": "",
+  "mail": "",
+  "pgp": "",
+  "hash": "",
+  "matrix": "",
+  "session": "",
+  "telegram": "",
+  "tox": "",
+  "affiliates": "",
+  "other": "",
+  "raas": false,
+  "simplex": "",
+  "max": "",
+  "sonar": ""
+ },
+ [
+  {
+   "post_title": "Envoy Source",
+   "discovered": "2026-12-14 15:14:09.941409",
+   "description": "Envoy Source specializes in custom-tailored third-party logistics (3PL) solutions, focusing on high-value electronics packaging and e-commerce logistics.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
+   "link": null,
+   "magnet": null,
+   "screen": null,
+   "private": false,
+   "misp_uuid": "b34cdae9-e093-5901-a1d9-85dd68b4d25d"
+  },
+  {
+   "post_title": "Construction and Restoration",
+   "discovered": "2026-12-14 15:14:08.886951",
+   "description": "Guain Costruzioni e Restauri sas is based in San Biagio di Callalta in the province of Treviso.Over the course of its more than 50 years of local business as a construction company focused on residential renovations, it has specialized in the restoration and structural consolidation of historic buildings and large residential complexes such as condominiums, ensuring both minorand major maintenance.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
+   "link": null,
+   "magnet": null,
+   "screen": null,
+   "private": false,
+   "misp_uuid": "35b86173-a099-5dfa-ab60-552a6ecc9011"
+  },
+  {
+   "post_title": "Scorziello Sasa",
+   "discovered": "2026-12-14 15:14:07.877646",
+   "description": "Scorziello SASA has been dedicated to serving fishing enthusiasts for over ninety years, focusing on research and development to meet the needs of discerning anglers.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports), personal files and customers data.",
+   "link": null,
+   "magnet": null,
+   "screen": null,
+   "private": false,
+   "misp_uuid": "e95ad8ca-a8df-5d9e-9597-05c0b8ad2b8b"
+  },
+  {
+   "post_title": "Chamberlain Companies",
+   "discovered": "2026-12-14 15:14:06.821811",
+   "description": "Chamberlain Companies, Inc. is a full service millwork firm, with state of the art equipment and facilities.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports, invoices), employees and customers information, a bit of personal files and customers data.",
+   "link": null,
+   "magnet": null,
+   "screen": null,
+   "private": false,
+   "misp_uuid": "0e508f42-e3c0-539b-ab9e-83340cf99261"
+  },
+  {
+   "post_title": "IPLOCA",
+   "discovered": "2026-12-14 15:14:05.699560",
+   "description": "During a meeting in Paris, France on 20-21 June 1966, the then leaders of the international Energy and Pipeline construction industry established the International Division of the Pipe Line Contractors Association as a division of the Pipe Line Contractors Association (PLCA) of the United States.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
+   "link": null,
+   "magnet": null,
+   "screen": null,
+   "private": false,
+   "misp_uuid": "f5e3a234-4b61-590e-a714-06f4a5692b61"
+  }
+ ]
+]
